@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Kelas &amp; Jadwal Belajar RPL</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <header class="bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 font-extrabold text-base">
+        <span class="w-9 h-9 rounded-xl bg-indigo-500 flex items-center justify-center text-white">
+          <i class="fa-solid fa-code"></i>
+        </span>
+        <span>Portal Belajar RPL</span>
+      </a>
+      <nav class="flex items-center gap-2 text-xs font-bold">
+        <a href="index.html" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white">Beranda</a>
+        <a href="kontak.html" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 transition">Kontak &amp; Lapor Tugas</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="max-w-5xl mx-auto w-full px-5 py-8 space-y-6 flex-1">
+    <section class="rounded-3xl bg-gradient-to-r from-indigo-600 via-violet-600 to-sky-500 text-white p-6 md:p-8 shadow-lg">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold">
+        <i class="fa-solid fa-rocket"></i> Target PKL Juli 2027
+      </span>
+      <h1 class="mt-3 text-2xl md:text-4xl font-extrabold leading-tight">
+        Jadwal &amp; Papan Progres Belajar Mingguan
+      </h1>
+      <p class="mt-2 text-sm text-indigo-100 max-w-2xl">
+        Mini proyek kolaborasi tim untuk melatih alur kerja GitHub (<code class="bg-black/20 px-1.5 py-0.5 rounded">clone</code>, <code class="bg-black/20 px-1.5 py-0.5 rounded">branch</code>, <code class="bg-black/20 px-1.5 py-0.5 rounded">pull</code>, <code class="bg-black/20 px-1.5 py-0.5 rounded">PR</code>) sekaligus membangun dokumentasi <code class="bg-black/20 px-1.5 py-0.5 rounded">README.md</code> portofolio.
+      </p>
+      <div class="mt-5 flex flex-wrap gap-3">
+        <a href="kontak.html" class="px-5 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs transition">
+          Buka Halaman Kontak &amp; Tugas <i class="fa-solid fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Kartu Modul -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <article class="bg-white rounded-3xl border border-slate-200 p-5 shadow-sm space-y-2">
+        <span class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">SELESAI</span>
+        <h2 class="text-base font-extrabold text-slate-900">1. Git Lokal &amp; .gitignore</h2>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Memahami 3 area kerja Git, commit bertahap, melindungi file rahasia <code class="text-rose-600 font-semibold">.env</code>, serta branch &amp; merge dasar.
+        </p>
+      </article>
+
+      <article class="bg-white rounded-3xl border-2 border-indigo-300 p-5 shadow-sm space-y-2">
+        <span class="px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-800 text-[11px] font-extrabold">SEDANG BERJALAN</span>
+        <h2 class="text-base font-extrabold text-slate-900">2. Kolaborasi PR &amp; README</h2>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Praktik <code class="text-indigo-700 font-semibold">clone</code>, sinkronisasi <code class="text-indigo-700 font-semibold">pull</code>, buka Pull Request, dan menulis <code class="text-indigo-700 font-semibold">README.md</code> portofolio.
+        </p>
+      </article>
+
+      <article class="bg-white rounded-3xl border border-slate-200 p-5 shadow-sm space-y-2">
+        <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-[11px] font-extrabold">BERIKUTNYA</span>
+        <h2 class="text-base font-extrabold text-slate-900">3. Modularitas JavaScript</h2>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Memecah kode JS ke modul terpisah menggunakan <code class="text-slate-800 font-semibold">export</code> dan <code class="text-slate-800 font-semibold">import</code> agar siap masuk backend &amp; Vue.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-4 px-5 text-center text-xs text-slate-500">
+    Portal Belajar RPL &bull; Proyek Simulasi Kolaborasi GitHub (Desember 2026)
+  </footer>
+</body>
+</html>
